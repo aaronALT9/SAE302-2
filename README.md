@@ -24,7 +24,6 @@ Le projet suit une logique de storytelling en entonnoir : **surprendre, prouver,
 
 | Domaine | Outils |
 |---|---|
-| Framework JS | *[à compléter : ex. Vue, React, Svelte…]* |
 | Visualisation | Chart.js |
 | Maquettes | Figma |
 | Hébergement | Vercel |
